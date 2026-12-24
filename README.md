@@ -245,3 +245,6 @@ FROM Employees;
 SELECT * FROM Employee_Details;
 SELECT COUNT(*) AS Total_Departments
 FROM Departments;
+<img width="1920" height="1080" alt="Screenshot (170)" src="https://github.com/user-attachments/assets/d0e2e709-2cf3-4d5e-9231-d62c7f1bc423" />
+<img width="1920" height="1080" alt="Screenshot (171)" src="https://github.com/user-attachments/assets/f86060ee-7fc5-46a3-a400-71ce171e4a01" />
+<img width="1920" height="1080" alt="Screenshot (172)" src="https://github.com/user-attachments/assets/1725dd7a-c7e1-48c6-9b79-386f1f3bdcce" />
